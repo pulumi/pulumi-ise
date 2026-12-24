@@ -156,10 +156,10 @@ def get_active_directory_groups_by_domain(domain: Optional[_builtins.str] = None
         sid_filter=pulumi.get(__ret__, 'sid_filter'),
         type_filter=pulumi.get(__ret__, 'type_filter'))
 def get_active_directory_groups_by_domain_output(domain: pulumi.Input[Optional[_builtins.str]] = None,
-                                                 filter: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                 filter: pulumi.Input[Optional[_builtins.str]] = None,
                                                  join_point_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                 sid_filter: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                 type_filter: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                 sid_filter: pulumi.Input[Optional[_builtins.str]] = None,
+                                                 type_filter: pulumi.Input[Optional[_builtins.str]] = None,
                                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetActiveDirectoryGroupsByDomainResult]:
     """
     This data source can read the Active Directory Groups By Domain.
