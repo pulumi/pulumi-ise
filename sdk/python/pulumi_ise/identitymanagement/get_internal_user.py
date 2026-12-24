@@ -310,8 +310,8 @@ def get_internal_user(id: Optional[_builtins.str] = None,
         password_never_expires=pulumi.get(__ret__, 'password_never_expires'),
         password_wo=pulumi.get(__ret__, 'password_wo'),
         password_wo_version=pulumi.get(__ret__, 'password_wo_version'))
-def get_internal_user_output(id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                             name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_internal_user_output(id: pulumi.Input[Optional[_builtins.str]] = None,
+                             name: pulumi.Input[Optional[_builtins.str]] = None,
                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetInternalUserResult]:
     """
     This data source can read the Internal User.

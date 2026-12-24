@@ -167,8 +167,8 @@ def get_sxp_local_binding(id: Optional[_builtins.str] = None,
         sgt=pulumi.get(__ret__, 'sgt'),
         sxp_vpn=pulumi.get(__ret__, 'sxp_vpn'),
         vns=pulumi.get(__ret__, 'vns'))
-def get_sxp_local_binding_output(id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                 name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_sxp_local_binding_output(id: pulumi.Input[Optional[_builtins.str]] = None,
+                                 name: pulumi.Input[Optional[_builtins.str]] = None,
                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSxpLocalBindingResult]:
     """
     This data source can read the SXP Local Binding.

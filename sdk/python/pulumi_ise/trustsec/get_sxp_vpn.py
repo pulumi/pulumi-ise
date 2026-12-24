@@ -115,8 +115,8 @@ def get_sxp_vpn(id: Optional[_builtins.str] = None,
         id=pulumi.get(__ret__, 'id'),
         name=pulumi.get(__ret__, 'name'),
         sxp_vpn_name=pulumi.get(__ret__, 'sxp_vpn_name'))
-def get_sxp_vpn_output(id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                       name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_sxp_vpn_output(id: pulumi.Input[Optional[_builtins.str]] = None,
+                       name: pulumi.Input[Optional[_builtins.str]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSxpVpnResult]:
     """
     This data source can read the SXP VPN.
